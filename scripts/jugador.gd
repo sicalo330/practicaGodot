@@ -26,7 +26,7 @@ func caminar(delta):
 	direccion = transform.basis * Vector3(Input.get_axis("izquierda","derecha"),0,Input.get_axis("adelante","atrás")).normalized()
 	
 	#Al parecer el usar delta hace que el jugador se mueva a la misma velocdiad sin importar la potencia del PC
-	#velocity.x = direccion.x * velocidad * delta
+	velocity.x = direccion.x * velocidad * delta
 	velocity.z = direccion.z * velocidad * delta
 	
 func mover_camara(event):
